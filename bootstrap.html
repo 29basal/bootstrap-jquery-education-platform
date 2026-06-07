@@ -1,0 +1,1923 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<title>Boostrap</title>
+	  <!-- Bootstrap CSS -->
+    <link 
+      rel="stylesheet" 
+      href="https://cdn.jsdelivr.net/npm/bootstrap@4.6.2/dist/css/bootstrap.min.css">
+      <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+    <style>
+    	.main-navbar {
+    background: rgba(15, 15, 15, 0.85);
+    backdrop-filter: blur(14px);
+    -webkit-backdrop-filter: blur(14px);
+
+    padding: 22px 0;
+
+    position: fixed;
+    top: 0;
+    width: 100%;
+    z-index: 9999;
+}
+
+.main-navbar .navbar-brand {
+    font-size: 1.5rem;
+    font-weight: 900;
+    letter-spacing: 3px;
+    color: #ffffff!important;
+}
+
+.main-navbar .nav-link {
+    font-size: 1.25rem;
+    font-weight: 700;
+    color: #e6f1ff!important;
+    margin-left: 22px;
+    letter-spacing: 1px;
+}
+.main-navbar .nav-link:hover {
+    color: #4fc3ff!important;
+}
+.main-navbar .nav-item.active .nav-link {
+    color: #4fc3ff!important;
+}
+.main-navbar .btn-success {
+    font-size: 1.05rem;
+    font-weight: 700;
+    padding: 8px 26px;
+    border-radius: 30px;
+}
+
+.main-navbar .nav-link::after {
+    content: "";
+    position: absolute;
+    left: 0;
+    bottom: -6px;
+    width: 0;
+    height: 2px;
+    background: #00c6ff;
+    transition: width 0.3s ease;
+}
+
+.main-navbar .nav-link:hover::after {
+    width: 100%;
+}
+
+.main-navbar .nav-link:hover {
+    color: #fff!important;
+}
+
+.navbar .btn-success{
+    border-radius:20px;
+    padding:6px 20px;
+}
+ .navbar-scrolled {
+    background: rgba(10,10,10,0.85)!important;
+    padding: 10px 0;
+    box-shadow: 0 8px 25px rgba(0,0,0,0.6);
+}
+.logo-icon {
+    font-size: 1.8rem;
+    margin-right: 10px;
+    color: #4fc3ff;
+}
+
+.logo-text {
+    font-size: 1.5rem;
+    font-weight: 900;
+    letter-spacing: 3px;
+    color: #ffffff;
+}
+
+        body {
+            background: #0f172a;
+            font-family: "Segoe UI", sans-serif;
+        }
+         
+        section {
+            padding: 60px 0;
+        }
+        pre {
+            background: #0f172a;
+            color: #00ffcc;
+            padding: 15px;
+            border-radius: 8px;
+        }
+        .box {
+            background:#0f172a;
+            padding: 30px;
+            border-radius: 10px;
+            box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+        }
+         
+ 
+ 
+  
+pre{
+    background:#0f172a;
+    color:#0f172a;
+    padding:15px;
+    border-radius:10px;
+}
+.dark{
+    background:#121212!important;
+    color:#fff!important;
+}
+
+ 
+ 
+
+body{
+    font-family:"Segoe UI", sans-serif;
+    background:#0f172a;
+    padding-top:70px; 
+    color:#e6f1ff;
+}
+section{
+    padding:70px 0;
+    background:#0f172a;
+}
+
+ .bg-light{
+    background: transparent!important;
+}
+
+ .jquery-box{
+    background: rgba(255,255,255,0.06);
+    backdrop-filter: blur(14px);
+    border-radius: 20px;
+    padding: 40px;
+    margin-bottom: 50px;
+
+    box-shadow: 0 25px 60px rgba(0,0,0,0.5);
+}
+.jquery-box h2{
+    font-size: 2.3rem;
+    font-weight: 900;
+    margin-bottom: 20px;
+    color: #ffffff;
+    letter-spacing: 1px;
+}
+.jquery-box h3{
+    font-size: 1.6rem;
+    font-weight: 700;
+    margin-bottom: 16px;
+    color: #e2e8f0;
+}
+.jquery-box p,
+.jquery-box li{
+    font-size: 1.2rem;
+    line-height: 2;
+    color: #e6f1ff;
+}
+.jquery-box ul{
+    padding-left: 20px;
+    margin-top: 10px;
+}
+.jquery-box pre{
+    background: #020617;
+    border-radius: 14px;
+    padding: 20px;
+    margin-top: 20px;
+    color: #4fc3ff;
+    overflow-x: auto;
+}
+.jquery-box{
+    transition: 0.4s ease;
+}
+
+.jquery-box:hover{
+    transform: translateY(-6px);
+    box-shadow: 0 30px 70px rgba(79,195,255,0.15);
+}
+.jquery-box pre,
+pre{
+    font-size: 1.15rem;      
+    line-height: 1.8;
+    color: #ffffff;          
+    background: #020617;
+    padding: 24px;
+    border-radius: 14px;
+    overflow-x: auto;
+}
+pre code{
+    color: #ffffff;
+    font-family: "Fira Code", monospace;
+}
+
+table,
+.table{
+    color:#e6f1ff;
+}
+
+.table td,
+.table th{
+    background:rgba(255,255,255,0.04);
+    border-color:rgba(255,255,255,0.15);
+}
+.card{
+    background:#020617;
+    color:#e6f1ff;
+    border:none;
+}
+
+.card p,
+.card h5{
+    color:#e6f1ff;
+}
+h2{
+    color:#ffffff;
+}
+
+h5{
+    color:#7dd3fc;
+}
+pre{
+    border-left:4px solid #4fc3ff;
+}
+.navbar{
+    background: rgba(15,23,42,0.95);
+    backdrop-filter: blur(12px);
+
+    border-bottom: 2px solid rgba(79,195,255,0.85);
+
+    box-shadow:
+        0 10px 30px rgba(0,0,0,0.4),
+        0 2px 12px rgba(79,195,255,0.45);
+}
+.navbar::after{
+    content:"";
+    position:absolute;
+    left:0;
+    bottom:0;
+    width:100%;
+    height:2px;
+
+    background: linear-gradient(
+        90deg,
+        transparent,
+        #4fc3ff,
+        #38bdf8,
+        #4fc3ff,
+        transparent
+    );
+
+    box-shadow: 0 0 15px rgba(79,195,255,0.9);
+}
+
+
+.navbar .nav-link{
+    color:#e6f1ff;
+    font-size:1.05rem;
+    font-weight:600;
+    margin-right:12px;
+}
+
+.navbar .nav-link:hover{
+    color:#4fc3ff;
+}
+.navbar .nav-link.active{
+    color:#4fc3ff;
+}
+.navbar{
+    box-shadow: 0 10px 30px rgba(0,0,0,0.4);
+}
+.navbar-toggler{
+    border:none;
+}
+
+.navbar-brand img{
+    height: 195px;              
+    width: auto;
+
+    transform: scale(1.3);    
+    transform-origin: left center;
+}
+
+
+.navbar{
+    height: 72px;              
+    padding: 0 20px;
+    display: flex;
+    align-items: center;
+}
+
+.navbar-brand{
+    display: flex;
+    align-items: center;
+    height: 100%;
+}
+
+
+@media (max-width: 768px){
+    .navbar{
+        height: 64px;
+    }
+
+    .navbar-brand img{
+        height: 40px;
+        transform: scale(1.15);
+    }
+}
+
+.navbar-brand{
+    margin-left: 0;
+    padding-left: 12px;   
+}
+.navbar{
+    justify-content: flex-start;
+}
+.navbar-brand{
+    position: absolute;
+    left: 16px;
+}
+
+.card,
+.jquery-box,
+.contact-box,
+.box{
+    position: relative;
+}
+
+.card::after,
+.jquery-box::after,
+.contact-box::after,
+.box::after{
+    content:"";
+    position:absolute;
+    inset:-2px;
+    border-radius: inherit;
+    background: linear-gradient(
+        120deg,
+        rgba(79,195,255,0.25),
+        transparent 40%,
+        rgba(79,195,255,0.2)
+    );
+    filter: blur(20px);
+    z-index:-1;
+}
+.jquery-box{
+    margin-bottom: 90px;
+    box-shadow:
+        0 25px 60px rgba(0,0,0,0.6),
+        0 0 0 1px rgba(79,195,255,0.12);
+}
+.jquery-box{
+    position: relative;
+    margin-bottom: 80px; 
+}
+
+.jquery-box::before{
+    content:"";
+    position:absolute;
+    left:50%;
+    bottom:-40px;
+    transform:translateX(-50%);
+
+    width:60%;
+    height:2px;
+
+    background: linear-gradient(
+        90deg,
+        transparent,
+        rgba(79,195,255,0.9),
+        transparent
+    );
+
+    box-shadow: 0 0 18px rgba(79,195,255,0.8);
+}
+
+.navbar .btn-primary{
+    background: #4fc3ff;
+    border-color: #4fc3ff;
+    color: #020617;
+    font-weight: 700;
+}
+.navbar .btn-primary:hover{
+    background: #38bdf8;
+    border-color: #38bdf8;
+    color: #020617;
+    box-shadow: 0 0 18px rgba(79,195,255,0.8);
+}
+.navbar .btn-primary{
+    box-shadow:
+        0 0 12px rgba(79,195,255,0.6),
+        0 6px 20px rgba(0,0,0,0.4);
+}
+.navbar .btn-primary{
+    box-shadow:
+        0 0 12px rgba(79,195,255,0.6),
+        0 6px 20px rgba(0,0,0,0.4);
+}
+@media (max-width:768px){
+    .navbar .btn-primary{
+        padding: 8px 18px;
+        font-size: 0.95rem;
+    }
+}
+.modal-content{
+    backdrop-filter: blur(18px);
+    background: rgba(15,23,42,0.95);
+    box-shadow: 0 25px 60px rgba(0,0,0,0.8);
+}
+
+.modal-title{
+    font-weight:800;
+    letter-spacing:1px;
+}
+
+.modal .form-control{
+    background:#0f172a;
+    border:1px solid #334155;
+    color:#fff;
+}
+
+.modal .form-control:focus{
+    border-color:#4fc3ff;
+    box-shadow:0 0 0 0.2rem rgba(79,195,255,.25);
+}
+.glow-btn{
+    box-shadow: 0 0 15px rgba(34,197,94,.6);
+    transition: all .3s ease;
+}
+.glow-btn:hover{
+    box-shadow: 0 0 30px rgba(34,197,94,.9);
+    transform: translateY(-2px);
+}
+/* MODAL ANA KUTU */
+.uye-modal{
+    background: rgba(15,23,42,0.95);
+    backdrop-filter: blur(22px);
+    border-radius: 20px;
+    box-shadow:
+        0 40px 80px rgba(0,0,0,.8),
+        0 0 40px rgba(79,195,255,.25);
+    border: 1px solid rgba(255,255,255,.08);
+}
+
+/* BAŞLIK */
+.uye-modal .modal-title{
+    font-weight:900;
+    letter-spacing:1px;
+}
+.uye-modal .modal-title small{
+    display:block;
+    font-size:.9rem;
+    color:#94a3b8;
+    margin-top:4px;
+}
+
+/* INPUT */
+.uye-modal .form-control{
+    background:#020617;
+    border:1px solid #334155;
+    color:#fff;
+    border-radius:12px;
+    padding:14px;
+    transition:.3s;
+}
+.uye-modal .form-control:focus{
+    border-color:#4fc3ff;
+    box-shadow:0 0 0 .2rem rgba(79,195,255,.25);
+}
+
+/* BUTON */
+.uye-modal .btn-primary{
+    background: linear-gradient(135deg,#0d6efd,#00c6ff);
+    border:none;
+    border-radius:30px;
+    font-weight:700;
+    letter-spacing:1px;
+    box-shadow:0 15px 35px rgba(0,198,255,.35);
+}
+.uye-modal .btn-primary:hover{
+    transform: translateY(-2px);
+    box-shadow:0 20px 45px rgba(0,198,255,.55);
+}
+.modal.fade .modal-dialog{
+    transform: scale(.85) translateY(40px);
+    transition: all .35s ease;
+}
+.modal.show .modal-dialog{
+    transform: scale(1) translateY(0);
+}
+/* FORM BAŞLIKLARI  */
+.uye-modal label{
+    color: #e5f0ff;          
+    font-weight: 700;
+    letter-spacing: .5px;
+    margin-bottom: 6px;
+    display: block;
+    text-shadow: 0 1px 6px rgba(0,0,0,.6);
+}
+/* Input içi yazı */
+.uye-modal .form-control{
+    color: #ffffff;
+}
+
+/* Placeholder */
+.uye-modal .form-control::placeholder{
+    color: #94a3b8;
+    opacity: 1;
+}
+/* MODAL ÜST BAŞLIK */
+.uye-modal .modal-title{
+    color: #f8fafc;
+    text-shadow:
+        0 2px 10px rgba(0,0,0,.8),
+        0 0 20px rgba(79,195,255,.35);
+}
+.uye-modal label::after{
+    content:"";
+    display:block;
+    width:30px;
+    height:2px;
+    margin-top:4px;
+    background: linear-gradient(90deg,#4fc3ff,transparent);
+}
+/* FOOTER */
+.site-footer{
+    margin-top: 120px;
+    padding: 80px 0 30px;
+    background: linear-gradient(
+        180deg,
+        rgba(2,6,23,0.95),
+        rgba(15,23,42,0.98)
+    );
+    backdrop-filter: blur(16px);
+    border-top: 2px solid rgba(79,195,255,0.6);
+    box-shadow: 0 -20px 50px rgba(0,0,0,0.8);
+    color: #e6f1ff;
+}
+
+.site-footer::before{
+    content:"";
+    position:absolute;
+    left:0;
+    top:0;
+    width:100%;
+    height:2px;
+    background: linear-gradient(
+        90deg,
+        transparent,
+        #4fc3ff,
+        #38bdf8,
+        #4fc3ff,
+        transparent
+    );
+    box-shadow: 0 0 18px rgba(79,195,255,0.9);
+}
+
+/* BAŞLIKLAR */
+.footer-title{
+    font-weight: 900;
+    letter-spacing: 1px;
+    margin-bottom: 18px;
+    color: #f8fafc;
+    text-shadow: 0 2px 10px rgba(0,0,0,.8);
+}
+
+/* METİN */
+.footer-text{
+    color: #94a3b8;
+    line-height: 1.8;
+    font-size: 1.05rem;
+}
+
+/* LİNKLER */
+.footer-links{
+    list-style: none;
+    padding: 0;
+}
+.footer-links li{
+    margin-bottom: 10px;
+}
+.footer-links a{
+    color: #e6f1ff;
+    text-decoration: none;
+    font-weight: 600;
+    transition: .3s;
+}
+.footer-links a:hover{
+    color: #4fc3ff;
+    text-shadow: 0 0 10px rgba(79,195,255,.6);
+}
+
+/* ALT SATIR */
+.footer-bottom{
+    margin-top: 40px;
+    padding-top: 20px;
+    border-top: 1px solid rgba(255,255,255,.08);
+    font-size: .95rem;
+    color: #94a3b8;
+}
+/* SOSYAL MEDYA */
+.footer-social{
+    display: flex;
+    gap: 14px;
+    margin-top: 18px;
+}
+
+.social-icon{
+    width: 44px;
+    height: 44px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50%;
+    background: rgba(255,255,255,0.06);
+    color: #e6f1ff;
+    font-size: 1.25rem;
+    transition: all .35s ease;
+    box-shadow: 0 0 0 rgba(0,0,0,0);
+}
+
+.social-icon:hover{
+    transform: translateY(-4px) scale(1.05);
+}
+
+/* PLATFORM RENKLERİ + IŞIK */
+.social-icon.instagram:hover{
+    background: linear-gradient(135deg,#f58529,#dd2a7b,#8134af);
+    box-shadow: 0 0 25px rgba(221,42,123,.7);
+}
+
+.social-icon.twitter:hover{
+    background: #1da1f2;
+    box-shadow: 0 0 25px rgba(29,161,242,.7);
+}
+
+.social-icon.github:hover{
+    background: #020617;
+    box-shadow: 0 0 25px rgba(255,255,255,.35);
+}
+
+.social-icon.linkedin:hover{
+    background: #0a66c2;
+    box-shadow: 0 0 25px rgba(10,102,194,.7);
+}
+/* WEB SITE IKONU */
+.social-icon.website:hover{
+    background: linear-gradient(135deg,#4fc3ff,#38bdf8);
+    box-shadow: 0 0 25px rgba(79,195,255,.9);
+}
+/* SCROLL TO TOP */
+#scrollTopBtn{
+    position: fixed;
+    bottom: 30px;
+    right: 30px;
+    width: 52px;
+    height: 52px;
+    border-radius: 50%;
+    border: none;
+    background: linear-gradient(135deg,#4fc3ff,#38bdf8);
+    color: #020617;
+    font-size: 1.4rem;
+    font-weight: 900;
+    cursor: pointer;
+    display: none;
+    z-index: 9999;
+
+    box-shadow:
+        0 0 25px rgba(79,195,255,.8),
+        0 10px 25px rgba(0,0,0,.6);
+
+    transition: all .35s ease;
+}
+
+#scrollTopBtn:hover{
+    transform: translateY(-6px) scale(1.08);
+    box-shadow:
+        0 0 40px rgba(79,195,255,1),
+        0 15px 35px rgba(0,0,0,.8);
+}
+/* FOOTER ANIMASYON */
+.site-footer{
+    opacity: 0;
+    transform: translateY(40px);
+    animation: footerReveal 1.2s ease forwards;
+}
+
+@keyframes footerReveal{
+    to{
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+.site-footer{
+    opacity: 0;
+    transform: translateY(60px);
+    transition: all .8s ease;
+}
+.site-footer.show{
+    opacity: 1;
+    transform: translateY(0);
+}
+.site-footer{
+    margin-top: 160px;          
+    padding: 110px 0 50px;     
+}
+.footer-social{
+    display: flex;
+    gap: 22px;
+    margin-top: 28px;       
+}
+
+.social-icon{
+    width: 60px;            
+    height: 60px;
+    font-size: 1.6rem;      
+    border-radius: 50%;
+}
+.social-icon:hover{
+    transform: translateY(-8px) scale(1.12);
+}
+@media (max-width:768px){
+    .footer-social{
+        justify-content: center;
+    }
+
+    .social-icon{
+        width: 52px;
+        height: 52px;
+        font-size: 1.4rem;
+    }
+}
+.site-footer .row > div{
+    margin-bottom: 30px;
+}
+.footer-row{
+    row-gap: 60px;       
+}
+
+.footer-left,
+.footer-center,
+.footer-right{
+    padding: 0 30px;
+}
+.footer-center{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.footer-social{
+    margin-top: 35px;
+    gap: 40px;            
+}
+@media (max-width:768px){
+    .footer-left,
+    .footer-center,
+    .footer-right{
+        text-align: center;
+        padding: 0 15px;
+    }
+
+    .footer-right{
+        text-align: center !important;
+    }
+}
+/* ARAMA MOTORU */
+.search-form {
+    position: relative;
+}
+
+.search-wrapper {
+    position: relative;
+}
+
+.search-input {
+    background: rgba(15,23,42,0.9);
+    border: 1px solid rgba(79,195,255,0.8);
+    border-radius: 30px;
+    padding: 8px 42px 8px 18px;
+
+    color: #f8fafc;              
+    font-weight: 600;
+    caret-color: #4fc3ff;       
+
+    width: 190px;
+    transition: .3s;
+}
+
+
+.search-input::placeholder {
+    color: rgba(230,241,255,0.7);
+}
+
+.search-input:focus {
+    outline: none;
+    width: 230px;
+    background: rgba(255,255,255,0.12);
+    box-shadow: 0 0 18px rgba(79,195,255,0.6);
+}
+
+.search-icon {
+    position: absolute;
+    right: 14px;
+    top: 50%;
+    transform: translateY(-50%);
+    color: #4fc3ff;
+    pointer-events: none;
+}
+.search-input::placeholder {
+    color: #94a3b8;   
+    opacity: 1;
+}
+.search-input:focus {
+    outline: none;
+    width: 230px;
+    background: rgba(15,23,42,1);
+    color: #ffffff;
+    box-shadow: 0 0 20px rgba(79,195,255,0.75);
+}
+@media (max-width: 768px){
+    .navbar{
+        height: 72px;
+        padding: 0 14px;
+    }
+
+    .navbar-brand{
+        position: absolute;
+        left: 50%;
+        transform: translateX(-50%);
+        height: 100%;
+        display: flex;
+        align-items: center;
+    }
+
+    .navbar-brand img{
+        height: 265px;      
+        width: auto;
+        transform: none;
+    }
+
+    .navbar-toggler{
+        position: absolute;
+        right: 14px;
+    }
+}
+@media (max-width: 768px){
+
+    /* NAVBAR */
+    .navbar{
+        height: 72px;
+        padding: 0 12px;
+    }
+
+   
+    .navbar-brand{
+        position: absolute;
+        left: 50%;
+        transform: translateX(-50%);
+        height: 100%;
+        display: flex;
+        align-items: center;
+        z-index: 10;
+    }
+
+    .navbar-brand img{
+        height: 256px;
+        width: auto;
+    }
+
+    .navbar-toggler{
+        position: absolute;
+        right: 14px;
+        top: 50%;
+        transform: translateY(-50%);
+        z-index: 11;
+        border: none;
+    }
+
+    .navbar-toggler:focus{
+        outline: none;
+        box-shadow: none;
+    }
+}
+@media (max-width: 768px){
+
+    .navbar-collapse{
+        position: absolute;
+        top: 72px;          
+        left: 0;
+        width: 100%;
+
+        background: rgba(15,23,42,0.98);
+        backdrop-filter: blur(16px);
+
+        padding: 18px 22px;
+        border-radius: 0 0 18px 18px;
+
+        box-shadow: 0 20px 40px rgba(0,0,0,0.6);
+    }
+
+    .navbar-nav{
+        align-items: center;
+    }
+
+    .navbar-nav .nav-link{
+        font-size: 1.15rem;
+        padding: 10px 0;
+    }
+}
+.hero::after{
+    content:"";
+    position:absolute;
+    inset:0;
+    background:
+      radial-gradient(circle at 30% 20%, rgba(79,195,255,0.25), transparent 45%),
+      radial-gradient(circle at 70% 80%, rgba(56,189,248,0.18), transparent 50%);
+    z-index:1;
+    pointer-events:none;
+}
+@media (max-width: 768px){
+    .navbar{
+        height: 72px;
+        padding: 0 14px;
+    }
+
+    .navbar-brand{
+        position: absolute;
+        left: 50%;
+        transform: translateX(-50%);
+        height: 100%;
+        display: flex;
+        align-items: center;
+    }
+
+    .navbar-brand img{
+        height: 265px;      
+        width: auto;
+        transform: none;
+    }
+
+    .navbar-toggler{
+        position: absolute;
+        right: 14px;
+    }
+}
+@media (max-width: 768px){
+
+    /* NAVBAR */
+    .navbar{
+        height: 72px;
+        padding: 0 12px;
+    }
+
+    .navbar-brand{
+        position: absolute;
+        left: 50%;
+        transform: translateX(-50%);
+        height: 100%;
+        display: flex;
+        align-items: center;
+        z-index: 10;
+    }
+
+    .navbar-brand img{
+        height: 256px;
+        width: auto;
+    }
+
+    .navbar-toggler{
+        position: absolute;
+        right: 14px;
+        top: 50%;
+        transform: translateY(-50%);
+        z-index: 11;
+        border: none;
+    }
+
+    .navbar-toggler:focus{
+        outline: none;
+        box-shadow: none;
+    }
+}
+@media (max-width: 768px){
+
+    .navbar-collapse{
+        position: absolute;
+        top: 72px;          
+        left: 0;
+        width: 100%;
+
+        background: rgba(15,23,42,0.98);
+        backdrop-filter: blur(16px);
+
+        padding: 18px 22px;
+        border-radius: 0 0 18px 18px;
+
+        box-shadow: 0 20px 40px rgba(0,0,0,0.6);
+    }
+
+    .navbar-nav{
+        align-items: center;
+    }
+
+    .navbar-nav .nav-link{
+        font-size: 1.15rem;
+        padding: 10px 0;
+    }
+}
+@media (max-width: 768px){
+
+  .navbar-nav{
+    width: 100%;
+    text-align: center;
+  }
+
+  .navbar-nav .nav-item{
+    width: 100%;
+    margin-bottom: 12px;
+  }
+
+  /* Linkler */
+  .navbar-nav .nav-link{
+    font-size: 1.15rem;
+    padding: 10px 0;
+  }
+
+  /* Üye Ol */
+  .nav-action{
+    margin-top: 16px;
+  }
+
+  .nav-action .btn{
+    width: 100%;
+    font-size: 1.1rem;
+    padding: 12px;
+    border-radius: 30px;
+  }
+
+  /* Arama */
+  .nav-search{
+    margin-top: 10px;
+  }
+
+  .nav-search .search-input{
+    width: 100%;
+    text-align: left;
+    padding-left: 18px;
+  }
+}
+@media (max-width: 768px){
+  .navbar-collapse{
+    z-index: 9999;
+  }
+
+  .navbar-brand{
+    pointer-events: none;
+  }
+}
+.navbar-toggler{
+  width: 44px;
+  height: 36px;
+  border: 2px solid #4fc3ff !important;
+  border-radius: 10px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0;
+  background: transparent !important;
+}
+
+.navbar-toggler-icon{
+  background-image: none !important;
+  width: 26px;
+  height: 3px;
+  background-color: #4fc3ff !important;
+  position: relative;
+  display: block;
+}
+
+.navbar-toggler-icon::before,
+.navbar-toggler-icon::after{
+  content: "";
+  position: absolute;
+  left: 0;
+  width: 26px;
+  height: 3px;
+  background-color: #4fc3ff !important;
+}
+
+.navbar-toggler-icon::before{
+  top: -8px;
+}
+
+.navbar-toggler-icon::after{
+  top: 8px;
+}
+ .uye-ol-btn{
+  margin-right: 14px;
+}
+
+.nav-search{
+  margin-left: 6px;
+}
+
+    </style>
+</head>
+<body>
+
+<nav class="navbar navbar-expand-lg navbar-dark fixed-top main-navbar">
+  <div class="container">
+
+    <a class="navbar-brand d-flex align-items-center" href="#">
+  <img src="eb.png" alt="Bootcamp Logo" class="logo-img">
+</a>
+
+   <button class="navbar-toggler"
+        type="button"
+        data-toggle="collapse"
+        data-target="#menu">
+
+      <span class="navbar-toggler-icon"></span>
+    </button>
+
+<div class="collapse navbar-collapse" id="menu">
+
+
+      <ul class="navbar-nav ml-auto">
+
+        <li class="nav-item">
+          <a class="nav-link" href="index.html">Anasayfa</a>
+        </li>
+
+        <li class="nav-item">
+          <a class="nav-link" href="bootstrap.html">Bootstrap</a>
+        </li>
+
+        <li class="nav-item">
+          <a class="nav-link" href="jquery.html">jQuery</a>
+        </li>
+
+        <li class="nav-item">
+          <a class="nav-link" href="iletisim.html">İletişim</a>
+        </li>
+
+<a class="btn btn-success btn-sm px-4 glow-btn uye-ol-btn"
+   href="#"
+   data-toggle="modal"
+   data-target="#uyeOlModal">
+   Üye Ol
+</a>
+
+
+
+
+<li class="nav-item nav-search">
+  <form class="search-form w-100">
+    <div class="search-wrapper">
+      <input
+        id="siteSearch"
+        class="form-control search-input w-100"
+        type="search"
+        placeholder="Ara..."
+      >
+      <i class="fa-solid fa-magnifying-glass search-icon"></i>
+    </div>
+  </form>
+</li>
+
+    </div>
+  </div>
+</nav>
+
+
+<!-- BOOTSTRAP NEDİR -->
+<section>
+    <div class="container">
+        <div class="jquery-box">
+            <h2>Bootstrap Nedir?</h2>
+            <p>
+                <strong>Bootstrap</strong>, Twitter tarafından geliştirilmiş,
+                <strong>responsive (duyarlı)</strong> web siteleri oluşturmayı
+                kolaylaştıran bir <strong>CSS + JavaScript framework</strong>'üdür.
+            </p>
+<div class="jquery-box">
+            <h5>Bootstrap Ne İşe Yarar?</h5>
+            <ul>
+                <li>Mobil uyumlu (responsive) tasarım yapar</li>
+                <li>Hazır butonlar, kartlar, navbarlar sunar</li>
+                <li>CSS yazma ihtiyacını azaltır</li>
+                <li>Hızlı ve profesyonel arayüz oluşturur</li>
+            </ul>
+<div class="jquery-box">
+            <h5>Bootstrap İçeriği</h5>
+            <ul>
+                <li>Grid Sistemi (12 kolon)</li>
+                <li>Hazır CSS sınıfları</li>
+                <li>JavaScript bileşenleri (modal, dropdown, carousel)</li>
+            </ul>
+        </div>
+    </div>
+</section>
+
+<!-- GRID SISTEMI -->
+<section class="bg-light">
+    <div class="container">
+        <div class="jquery-box">
+            <h2>Bootstrap Grid Sistemi</h2>
+            <p>
+                Bootstrap 12 kolonlu bir grid sistemi kullanır.
+            </p>
+
+            <pre>
+&lt;div class="row"&gt;
+    &lt;div class="col-md-6"&gt;Sol&lt;/div&gt;
+    &lt;div class="col-md-6"&gt;Sağ&lt;/div&gt;
+&lt;/div&gt;
+            </pre>
+
+            <div class="row text-center">
+                <div class="col-md-6 bg-primary text-white p-3">col-md-6</div>
+                <div class="col-md-6 bg-success text-white p-3">col-md-6</div>
+            </div>
+        </div>
+    </div>
+</section>
+<!-- BOOTSTRAP + JQUERY ORNEK -->
+<section>
+    <div class="container">
+       <div class="jquery-box">
+            <h2>Bootstrap + jQuery Birlikte Kullanım</h2>
+
+            <button id="btnGoster" class="btn btn-primary">
+                Kartı Göster / Gizle
+            </button>
+
+            <div id="kart" class="card mt-4" style="display:none;">
+                <div class="card-body">
+                    <h5 class="card-title">Bootstrap Kart</h5>
+                    <p class="card-text">
+                        Bu kart jQuery ile açılıp kapanıyor.
+                    </p>
+                </div>
+            </div>
+
+            <pre>
+$("#btnGoster").click(function(){
+    $("#kart").slideToggle();
+});
+            </pre>
+        </div>
+    </div>
+</section>
+
+<!-- AVANTAJ / DEZAVANTAJ -->
+<section class="bg-light">
+    <div class="container">
+        <div class="jquery-box">
+            <h2>Avantajlar & Dezavantajlar</h2>
+
+            <h5>Bootstrap Avantajları</h5>
+            <ul>
+                <li>Hızlı geliştirme</li>
+                <li>Responsive tasarım</li>
+                <li>Geniş topluluk</li>
+            </ul>
+
+            <h5>Bootstrap Dezavantajları</h5>
+            <ul>
+                <li>Özgünlük azalabilir</li>
+                <li>Fazla CSS yükü</li>
+            </ul>
+
+            <h5>jQuery Avantajları</h5>
+            <ul>
+                <li>Az kod</li>
+                <li>Kolay DOM kontrolü</li>
+            </ul>
+
+            <h5>jQuery Dezavantajları</h5>
+            <ul>
+                <li>Modern JS ile önemi azaldı</li>
+                <li>Performans kaybı olabilir</li>
+            </ul>
+        </div>
+    </div>
+</section>
+
+<!-- NAVBAR -->
+<section>
+<div class="container">
+<div class="jquery-box">
+<h2>Bootstrap Navbar</h2>
+
+<nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+<a class="navbar-brand" href="#">LOGO</a>
+<button class="navbar-toggler" data-toggle="collapse" data-target="#menu">
+<span class="navbar-toggler-icon"></span>
+</button>
+<div class="collapse navbar-collapse" id="menu">
+<ul class="navbar-nav ml-auto">
+<li class="nav-item"><a class="nav-link" href="#">Anasayfa</a></li>
+<li class="nav-item"><a class="nav-link" href="#">Hakkımızda</a></li>
+<li class="nav-item"><a class="nav-link" href="#">İletişim</a></li>
+</ul>
+</div>
+</nav>
+</div>
+</div>
+</section>
+
+<!-- BUTTONS -->
+<section class="bg-light">
+<div class="container">
+<div class="jquery-box">
+<h2>Butonlar</h2>
+<button class="btn btn-primary">Primary</button>
+<button class="btn btn-success">Success</button>
+<button class="btn btn-danger">Danger</button>
+<button class="btn btn-outline-dark">Outline</button>
+</div>
+</div>
+</section>
+
+<!-- CARDS -->
+<section>
+<div class="container">
+<div class="jquery-box">
+<h2>Cards</h2>
+<div class="row">
+<div class="col-md-4">
+<div class="card">
+<div class="card-body">
+<h5>Kart 1</h5>
+<p>Bootstrap Card</p>
+</div>
+</div>
+</div>
+<div class="col-md-4">
+<div class="card bg-dark text-white">
+<div class="card-body">
+<h5>Kart 2</h5>
+<p>Dark Card</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+
+<!-- MODAL -->
+<section class="bg-light">
+<div class="container">
+<div class="jquery-box">
+<h2>Modal</h2>
+<button class="btn btn-primary" data-toggle="modal" data-target="#modal1">Modal Aç</button>
+
+<div class="modal fade" id="modal1">
+<div class="modal-dialog">
+<div class="modal-content">
+<div class="modal-header">
+<h5>Modal Başlık</h5>
+<button class="close" data-dismiss="modal">&times;</button>
+</div>
+<div class="modal-body">
+Modal içeriği
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+
+<section id="roadmap">
+<div class="container">
+<div class="jquery-box">
+<h2>📚 Eğitim Yol Haritası</h2>
+<p class="lead">Bu eğitim adım adım ilerler. Her bölüm bir öncekini temel alır.</p>
+
+<div class="row mt-4">
+<div class="col-md-3">
+<h5>1️⃣ Temeller</h5>
+<p>HTML, CSS, Bootstrap Grid</p>
+</div>
+<div class="col-md-3">
+<h5>2️⃣ Bootstrap</h5>
+<p>Components, Layout, Responsive</p>
+</div>
+<div class="col-md-3">
+<h5>3️⃣ jQuery</h5>
+<p>DOM, Events, Effects</p>
+</div>
+<div class="col-md-3">
+<h5>4️⃣ Proje</h5>
+<p>Gerçek site geliştirme</p>
+</div>
+</div>
+</div>
+</div>
+</section>
+<section class="bg-light">
+<div class="container">
+<div class="jquery-box">
+<h2>🧩 Bootstrap Bileşenleri</h2>
+<p>Bootstrap, hazır arayüz bileşenleriyle hızlı geliştirme sağlar.</p>
+
+<h5>Butonlar</h5>
+<button class="btn btn-primary">Primary</button>
+<button class="btn btn-success">Success</button>
+<button class="btn btn-outline-dark">Outline</button>
+
+<hr>
+
+<h5>Alert</h5>
+<div class="alert alert-warning">Bu bir uyarıdır</div>
+
+<h5>Badge</h5>
+<span class="badge badge-info">Yeni</span>
+</div>
+</div>
+</section>
+<section>
+<div class="container">
+<div class="jquery-box">
+<h2>📐 Bootstrap Grid Sistemi</h2>
+
+<p>
+Bootstrap 12 kolonlu bir sistem kullanır.
+Her satır (<code>.row</code>) toplamda 12 eder.
+</p>
+
+<pre>
+col-12  → Mobil
+col-sm  → Tablet
+col-md  → Laptop
+col-lg  → Büyük ekran
+</pre>
+
+<div class="row text-center">
+<div class="col-md-3 bg-primary text-white p-3">3</div>
+<div class="col-md-3 bg-success text-white p-3">3</div>
+<div class="col-md-3 bg-danger text-white p-3">3</div>
+<div class="col-md-3 bg-dark text-white p-3">3</div>
+</div>
+</div>
+</div>
+</section>
+
+
+<section>
+<div class="container">
+<div class="jquery-box">>
+<h2>📦 Bootstrap Versiyonları ve Farkları</h2>
+
+<table class="table table-bordered">
+<thead class="thead-dark">
+<tr>
+<th>Versiyon</th>
+<th>Özellikler</th>
+<th>Not</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Bootstrap 3</td>
+<td>Float tabanlı grid</td>
+<td>Artık önerilmez</td>
+</tr>
+<tr>
+<td>Bootstrap 4</td>
+<td>Flexbox, Cards, Utilities</td>
+<td>Hâlâ çok yaygın</td>
+</tr>
+<tr>
+<td>Bootstrap 5</td>
+<td>jQuery yok, CSS değişkenleri</td>
+<td>Gelecek burası</td>
+</tr>
+</tbody>
+</table>
+</div>
+</div>
+</section>
+
+
+<section class="bg-light">
+<div class="container">
+<div class="jquery-box">
+<h2>🧠 Utility Class Mantığı</h2>
+
+<p>
+Bootstrap’te küçük CSS sınıflarıyla hızlı tasarım yapılır.
+</p>
+
+<pre>
+.mt-3   → margin-top
+.p-4    → padding
+.text-center
+.bg-dark
+.text-white
+</pre>
+
+<p>
+Bu yapı sayesinde özel CSS yazmadan tasarım hızlanır.
+</p>
+</div>
+</div>
+</section>
+<section>
+<div class="container">
+<div class="jquery-box">
+<h2>📱 Responsive Tasarım Nasıl Çalışır?</h2>
+
+<p>
+Bootstrap ekran genişliğine göre otomatik davranır.
+</p>
+
+<ul>
+<li><strong>Mobil First</strong> yaklaşımı kullanır</li>
+<li>Önce mobil, sonra büyük ekran</li>
+<li>Media Query yazma ihtiyacını azaltır</li>
+</ul>
+
+<pre>
+col-12      → Mobil
+col-sm-6    → Tablet
+col-md-4    → Laptop
+col-lg-3    → Büyük ekran
+</pre>
+</div>
+</div>
+</section>
+<section class="bg-light">
+<div class="container">
+<div class="jquery-box">
+<h2>💼 Bootstrap & jQuery Nerede Kullanılır?</h2>
+
+<ul>
+<li>Kurumsal web siteleri</li>
+<li>Panel / Dashboard</li>
+<li>E-ticaret</li>
+<li>CMS sistemleri</li>
+</ul>
+
+<p>
+Frontend geliştiriciler için temel bilgidir.
+</p>
+</div>
+</div>
+</section>
+
+<section>
+  <div class="container">
+    <div class="jquery-box">
+      <h2>📘 Bootstrap Derin Bilgiler</h2>
+
+      <h5>Bootstrap Ne Sağlar?</h5>
+      <ul>
+        <li>Hızlı arayüz geliştirme</li>
+        <li>Mobil uyumlu tasarım</li>
+        <li>Standart yapı</li>
+        <li>Hazır bileşenler</li>
+      </ul>
+
+      <h5>Bootstrap Dosya Yapısı</h5>
+      <pre>
+bootstrap/
+├── css/
+│   └── bootstrap.min.css
+├── js/
+│   └── bootstrap.bundle.min.js
+      </pre>
+
+      <h5>Grid Örnek</h5>
+      <pre>
+&lt;div class="row"&gt;
+  &lt;div class="col-md-4"&gt;1&lt;/div&gt;
+  &lt;div class="col-md-4"&gt;2&lt;/div&gt;
+  &lt;div class="col-md-4"&gt;3&lt;/div&gt;
+&lt;/div&gt;
+      </pre>
+    </div>
+  </div>
+</section>
+
+
+<section>
+  <div class="container">
+    <div class="jquery-box">
+      <h2>📦 Bootstrap Bileşenleri (Detaylı)</h2>
+
+      <h5>Navbar</h5>
+      <pre>
+&lt;nav class="navbar navbar-expand-lg navbar-dark bg-dark"&gt;
+  &lt;a class="navbar-brand"&gt;LOGO&lt;/a&gt;
+&lt;/nav&gt;
+      </pre>
+
+      <h5>Alert</h5>
+      <div class="alert alert-success">Başarılı işlem</div>
+      <div class="alert alert-danger">Hata oluştu</div>
+
+      <h5>Progress Bar</h5>
+      <div class="progress">
+        <div class="progress-bar bg-success" style="width:70%">70%</div>
+      </div>
+
+      <h5>Badge</h5>
+      <span class="badge badge-primary">Yeni</span>
+      <span class="badge badge-warning">Uyarı</span>
+    </div>
+  </div>
+</section>
+
+<!-- RESPONSIVE TASARIM DETAY -->
+<section class="bg-light">
+  <div class="container">
+    <div class="jquery-box">
+      <h2>📱 Responsive Detaylı Kullanım</h2>
+
+      <pre>
+col-12      → Telefon
+col-sm-6    → Küçük tablet
+col-md-4    → Laptop
+col-lg-3    → Büyük ekran
+      </pre>
+
+      <div class="row text-center">
+        <div class="col-12 col-md-6 col-lg-3 bg-primary text-white p-3">1</div>
+        <div class="col-12 col-md-6 col-lg-3 bg-success text-white p-3">2</div>
+        <div class="col-12 col-md-6 col-lg-3 bg-danger text-white p-3">3</div>
+        <div class="col-12 col-md-6 col-lg-3 bg-dark text-white p-3">4</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="container">
+    <div class="jquery-box">
+      <h2>💼 Kariyer Yol Haritası</h2>
+
+      <ul>
+        <li>HTML / CSS</li>
+        <li>Bootstrap</li>
+        <li>JavaScript</li>
+        <li>jQuery</li>
+        <li>Framework (React, Vue)</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- SSS -->
+<section class="bg-light">
+  <div class="container">
+    <div class="jquery-box">
+      <h2>❓ Sık Sorulan Sorular</h2>
+
+      <p><strong>Bootstrap öğrenmek şart mı?</strong>  
+      Hız ve düzen için evet.</p>
+
+      <p><strong>jQuery hâlâ kullanılır mı?</strong>  
+      Mevcut projelerde evet.</p>
+    </div>
+  </div>
+</section>
+ 
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="row">
+
+      <!-- LOGO / HAKKINDA -->
+      <div class="col-md-4 mb-4">
+        <h4 class="footer-title">Bootstrap & jQuery</h4>
+        <p class="footer-text">
+          Modern, responsive ve etkileşimli web arayüzleri
+          geliştirmek isteyenler için hazırlanmış eğitim platformu.
+        </p>
+      </div>
+
+  <div class="footer-social">
+  <a href="#" class="social-icon instagram" title="Instagram">
+    <i class="fab fa-instagram"></i>
+  </a>
+
+  <a href="https://www.siten.com" class="social-icon website" title="Web Site">
+    <i class="fas fa-globe"></i>
+  </a>
+
+  <a href="#" class="social-icon linkedin" title="LinkedIn">
+    <i class="fab fa-linkedin-in"></i>
+  </a>
+</div>
+
+   
+
+      <!-- İLETİŞİM -->
+      <div class="col-md-4 mb-4">
+        <h5 class="footer-title">İletişim</h5>
+        <p class="footer-text">📧 info@egitimplatformu.com</p>
+        <p class="footer-text">📍 Türkiye</p>
+      </div>
+
+    </div>
+
+    <div class="footer-bottom text-center">
+      © 2023 Basal Software • Bootstrap & jQuery Eğitim Platformu • Tüm Hakları Saklıdır
+    </div>
+  </div>
+</footer>
+
+
+
+<div class="modal fade" id="uyeOlModal" tabindex="-1">
+  <div class="modal-dialog modal-dialog-centered modal-lg">
+    <div class="modal-content uye-modal">
+
+      <!-- HEADER -->
+      <div class="modal-header border-0">
+        <h3 class="modal-title">
+          🚀 Üye Ol
+          <small>Hemen katıl, öğrenmeye başla</small>
+        </h3>
+        <button type="button" class="close text-light" data-dismiss="modal">
+          &times;
+        </button>
+      </div>
+
+      <!-- BODY -->
+      <div class="modal-body">
+        <form id="uyeForm" class="row">
+
+          <div class="col-md-6 form-group">
+            <label>Ad</label>
+            <input type="text" class="form-control" placeholder="Adınız" required>
+          </div>
+
+          <div class="col-md-6 form-group">
+            <label>Soyad</label>
+            <input type="text" class="form-control" placeholder="Soyadınız" required>
+          </div>
+
+          <div class="col-12 form-group">
+            <label>Email</label>
+            <input type="email" class="form-control" placeholder="email@example.com" required>
+          </div>
+
+          <div class="col-md-6 form-group">
+            <label>Şifre</label>
+            <input type="password" class="form-control" placeholder="••••••••" required>
+          </div>
+
+          <div class="col-md-6 form-group">
+            <label>Şifre Tekrar</label>
+            <input type="password" class="form-control" placeholder="••••••••" required>
+          </div>
+
+          <div class="col-12 mt-3">
+            <button type="submit" class="btn btn-primary btn-block btn-lg">
+              ✨ Kayıt Ol
+            </button>
+          </div>
+
+        </form>
+      </div>
+
+    </div>
+  </div>
+</div>
+
+<button id="scrollTopBtn" title="Yukarı Çık">
+  ⬆️
+</button>
+
+
+
+
+
+<script src="https://code.jquery.com/jquery-3.6.4.min.js"></script>
+
+
+<!-- jQuery -->
+ <script src="https://cdn.jsdelivr.net/npm/bootstrap@4.6.2/dist/js/bootstrap.bundle.min.js"></script>
+<script>
+document.getElementById("siteSearch").addEventListener("keydown", function (e) {
+  if (e.key === "Enter") {
+    e.preventDefault();
+
+    const query = this.value.trim();
+    if (query.length > 0) {
+      window.location.href = "search.html?q=" + encodeURIComponent(query);
+    }
+  }
+});
+</script>
+
+<script>
+	
+        $('#heroSlider').carousel({
+  interval: 6000,
+  pause: false,
+  ride: 'carousel'
+});
+
+    $("#btnGoster").click(function(){
+        $("#kart").slideToggle();
+    });
+    $("#toggle").click(function(){
+    $("#panel").slideToggle();
+});
+
+$("#kontrol").click(function(){
+    let mail=$("#email").val();
+    if(mail.includes("@")){
+        $("#sonuc").text("Geçerli Email").css("color","green");
+    }else{
+        $("#sonuc").text("Geçersiz Email").css("color","red");
+    }
+});
+
+$("#darkBtn").click(function(){
+    $("body").toggleClass("dark");
+});
+
+
+$("#checkMail").click(function(){
+    let mail=$("#mail").val();
+    if(mail.includes("@")){
+        $("#mailResult").text("✔ Geçerli email").css("color","green");
+    }else{
+        $("#mailResult").text("✖ Geçersiz email").css("color","red");
+    }
+});
+$("#jqBtn").click(function(){
+    $("#jqText").fadeOut();
+});
+ 
+$("#uyeForm").on("submit", function(e){
+  e.preventDefault();
+
+  const btn = $(this).find("button[type='submit']");
+  btn.html("⏳ Kaydediliyor...");
+
+  setTimeout(() => {
+    btn.html("✅ Başarılı");
+    $("#uyeOlModal").modal("hide");
+  }, 1200);
+});
+document.querySelector(".search-input").addEventListener("keyup", function () {
+  let value = this.value.toLowerCase();
+  document.querySelectorAll("section, .contact-box").forEach(el => {
+    el.style.display = el.innerText.toLowerCase().includes(value) ? "" : "none";
+  });
+});
+$('.navbar-collapse .nav-link').on('click', function () {
+    $('.navbar-collapse').collapse('hide');
+  });
+
+  // Mobilde dışarı tıklanınca kapat
+  $(document).on('click', function (e) {
+    if (
+      !$(e.target).closest('.navbar, .navbar-toggler').length
+    ) {
+      $('.navbar-collapse').collapse('hide');
+    }
+  });
+  $(document).ready(function () {
+
+  $('#menu .nav-link').on('click', function () {
+    $('#menu').collapse('hide');
+  });
+
+  $(document).on('click', function (e) {
+    if (
+      $('#menu').hasClass('show') &&
+      !$(e.target).closest('.navbar').length
+    ) {
+      $('#menu').collapse('hide');
+    }
+  });
+
+  $(".uye-ol-btn").on("click", function () {
+    $("#menu").collapse("hide");
+  });
+
+});
+document.querySelector(".search-input").addEventListener("keyup", function () {
+  let value = this.value.toLowerCase();
+  document.querySelectorAll("section").forEach(el => {
+    el.style.display = el.innerText.toLowerCase().includes(value) ? "" : "none";
+  });
+});
+</script>
+
+
+
+
+
+
+
+
+</body>
+</html>
